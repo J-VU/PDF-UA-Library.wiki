@@ -1,5 +1,10 @@
 ## Links
 
+### Standards
+
+[PDF/UA-1 (ISO 14289-1)](https://www.iso.org/standard/64599.html)
+[PDF/A-2 (ISO 19005-2)](https://www.iso.org/standard/50655.html)
+
 ### Code
 
 [PDFTron on GitHub](https://github.com/PDFTron)
