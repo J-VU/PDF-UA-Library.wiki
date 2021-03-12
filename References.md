@@ -1,8 +1,15 @@
 ## Links
 
+### General information
+
+[PDF/UA in a Nutshell](https://www.pdfa.org/resource/pdfua-in-a-nutshell/)
+
+[An overview of PDF Inaccessibility](https://www.tpgi.com/pdf-inaccessibility/)
+
 ### Standards
 
 [PDF/UA-1 (ISO 14289-1)](https://www.iso.org/standard/64599.html)
+
 [PDF/A-2 (ISO 19005-2)](https://www.iso.org/standard/50655.html)
 
 ### Code
