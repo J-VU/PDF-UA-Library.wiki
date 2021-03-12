@@ -1,0 +1,1 @@
+The goal of this project is to produce an open library to check PDF/UA conformance programmatically as defined in the Matterhorn Protocol.
