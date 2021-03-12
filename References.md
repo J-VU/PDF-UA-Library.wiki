@@ -28,6 +28,8 @@
 
 [Acrobat Pro Accessibility](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html)
 
+[Commonlook PDF Validator for Adobe Acrobat](https://commonlook.com/accessibility-software/pdf-validator/)
+
 ### Online
 
 [PAVE](https://pave-pdf.org/)
