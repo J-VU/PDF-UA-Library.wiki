@@ -86,15 +86,90 @@ In short, it consists of 31 Checkpoints comprised of 136 Failure Conditions. Of 
 |     10-001     |     Character code cannot be mapped to Unicode.     |     UA1:7.2-2     |     Object     |     Machine     |     -     |
 
 #### Checkpoint 11: Declared Natural Language
+|     Index     |     Failure   Condition     |     Section     |     Type     |     How     |     See     |
+|-|-|-|-|-|-|
+|     11-001     |     Natural language for text in page content cannot be   determined.      |     UA1:7.2-3     |     Object     |     Machine     |     -     |
+|     11-002     |     Natural language for text in “Alt”, “ActualText” and   “E” attributes cannot be determined.     |     UA1:7.2-3     |     Object     |     Machine     |     -     |
+|     11-003     |     Natural language in the Outline entries cannot be   determined.     |     UA1:7.2-3     |     Object     |     Machine     |     -     |
+|     11-004     |     Natural language in the “Contents” entry for   annotations cannot be determined.     |     UA1:7.2-3     |     Object     |     Machine     |     -     |
+|     11-005     |     Natural language in the TU key for form fields cannot   be determined.     |     UA1:7.2-3     |     Object     |     Machine     |     -     |
+|     11-006     |     Natural language for document metadata cannot be   determined.     |     UA1:7.2-3     |     Doc     |     Machine     |     -     |
+|     11-007     |     Natural language is not appropriate.     |     UA1:7.2-3     |     All     |     Human     |     -     |
+
 #### Checkpoint 12: Stretchable Characters
+(Note: Human Only)
+|     Index     |     Failure   Condition     |     Section     |     Type     |     How     |     See     |
+|-|-|-|-|-|-|
+|     12-001     |     Stretched characters are not represented appropriately.       |     UA1:7.2-4     |     Object     |     Human     |     -     |
+
 #### Checkpoint 13: Graphics
+|     Index     |     Failure   Condition     |     Section     |     Type     |     How     |     See     |
+|-|-|-|-|-|-|
+|     13-001     |     Graphics objects other than text objects and artifacts   are not tagged with a Figure tag.     |     UA1:7.3-1     |     Object     |     Human     |     -     |
+|     13-002     |     A link with a meaningful background does not include   alternative text describing both the link and the graphic’s purpose.     |     UA1:7.3-1     |     Object     |     Human     |     -     |
+|     13-003     |     A caption is not tagged with a Caption tag.      |     UA1:7.3-2     |     Object     |     Human     |     -     |
+|     13-004     |     Figure tag alternative or replacement text missing.     |     UA1:7.3-3     |     Object     |     Machine     |     -     |
+|     13-005     |     Actual text used for a Figure for which Alternative   text is more appropriate.     |     UA1:7.3-4     |     Object     |     Human     |     -     |
+|     13-006     |     Graphics objects that possess semantic value only   within a group of graphics objects is tagged on its own.     |     UA1:7.3-5     |     Object     |     Human     |     -     |
+|     13-007     |     A more accessible representation is not used.     |     UA1:7.3-6     |     Object     |     Human     |     -     |
+
 #### Checkpoint 14: Headings
+|     Index     |     Failure   Condition     |     Section     |     Type     |     How     |     See     |
+|-|-|-|-|-|-|
+|     14-001     |     Headings are not tagged.     |     UA1:7.4-1     |     Doc     |     Human     |     01-006     |
+|     14-002     |     Does use numbered headings, but the first heading tag   is not H1.     |     UA1:7.4.2-1     |     Doc     |     Machine     |     -     |
+|     14-003     |     Numbered heading levels in descending sequence are   skipped (Example: H3 follows directly after H1).     |     UA1:7.4-1     |     Doc     |     Machine     |     -     |
+|     14-004     |     Numbered heading tags do not use Arabic numerals.     |     UA1:7.4.3-1     |     Object     |     Human     |     01-006     |
+|     14-005     |     Content representing a 7th level (or higher)   heading does not use an “H7” (or higher) tag.        |     UA1:7.4.3-1     |     Object     |     Human     |     01-006     |
+|     14-006     |     A node contains more than one H tag.     |     UA1:7.4.4-1     |     Object     |     Machine     |     -     |
+|     14-007     |     Document uses both H and H# tags.            NOTE: In weakly-structured documents, headings always   take the form “Hn” (e.g., H1, H2, Hn) without intervening whitespace or   numerical separators.     |     UA1:7.4.4-3     |     Doc     |     Machine     |     -     |
+
 #### Checkpoint 15: Tables
+|     Index     |     Failure   Condition     |     Section     |     Type     |     How     |     See     |
+|-|-|-|-|-|-|
+|     15-001     |     A row has a header cell, but that header cell is not   tagged as a header.     |     UA1:7.5-1     |     Object     |     Human     |     -     |
+|     15-002     |     A column has a header cell, but that header cell is not tagged as a header.     |     UA1:7.5-1     |     Object     |     Human     |     -     |
+|     15-003     |     In a table not organized with Headers attributes and IDs, a TH cell does not contain a Scope attribute.      |     UA1:7.5-2     |     Object     |     Machine     |     -     |
+|     15-004     |     Content   is tagged as a table for information that is not organized in rows and columns.     |     UA1:7.5-3     |     Object     |     Human     |     -     |
+|     15-005     |     A given cell’s header cannot be unambiguously determined.     |     UA1:7.5-2     |     Object     |     Human     |     01-006     |
+
 #### Checkpoint 16: Lists
+(Note: These are all Human)
+|     Index     |     Failure   Condition     |     Section     |     Type     |     How     |     See     |
+|-|-|-|-|-|-|
+|     16-001     |     List is an ordered list, but no value for the   ListNumbering attribute is present.     |     UA1:7.6-1     |     Object     |     Human     |     -     |
+|     16-002     |     List is an ordered list, but the ListNumbering value is   not one of the following: Decimal, UpperRoman, LowerRoman, UpperAlpha,   LowerAlpha.     |     UA1:7.6-1     |     Object     |     Human     |     -     |
+|     16-003     |     Content is a list but is not tagged as a list.     |     UA1:7.6-2     |     Object     |     Human     |     01-006     |
+
 #### Checkpoint 17: Mathematical Expressions
+|     Index     |     Failure   Condition     |     Section     |     Type     |     How     |     See     |
+|-|-|-|-|-|-|
+|     17-001     |     Content is a mathematical expression but is not tagged   with a Formula tag.     |     UA1:7.7-1     |     Object     |     Human     |     01-006     |
+|     17-002     |     Formula tag is missing an Alt attribute.     |     UA1:7.7-1     |     Object     |     Machine     |     -     |
+|     17-003     |     Unicode mapping requirements are not met.     |     UA1:7.7-2     |     Object     |     Machine     |     10-001     |
+
 #### Checkpoint 18: Page Headers and Footers
+(Note: These are both Human)
+|     Index     |     Failure   Condition     |     Section     |     Type     |     How     |     See     |
+|-|-|-|-|-|-|
+|     18-001     |     Headers and footers are not marked as pagination   artifacts.     |     UA1:7.8-1     |     Object     |     Human     |     -     |
+|     18-002     |     Header or footer artifacts are not classified as Header   or Footer subtypes.     |     UA1:7.8-1     |     Object     |     Human     |     -     |
+
 #### Checkpoint 19: Notes and References
+|     Index     |     Failure   Condition     |     Section     |     Type     |     How     |     See     |
+|-|-|-|-|-|-|
+|     19-001     |     Footnotes, endnotes, note labels are not tagged as   Note.     |     UA1:7.9-1     |     Object     |     Human     |     -     |
+|     19-002     |     References are not tagged as Reference.     |     UA1:7.9-1     |     Object     |     Human     |     -     |
+|     19-003     |     ID key of the Note tag is not present.     |     UA1:7.9-2     |     Object     |     Machine     |     -     |
+|     19-004     |     ID key of the Note tag is non-unique.     |     UA1:7.9-2     |     Object     |     Machine     |     -     |
+
 #### Checkpoint 20: Optional Content
+|     Index     |     Failure Condition     |     Section     |     Type     |     How     |     See     |
+|-|-|-|-|-|-|
+|     20-001     |     Name entry is missing or has an empty string as its value in   an Optional Content Configuration      Dictionary in the Configs entry in the OCProperties entry   in the Catalog dictionary.      |     UA1:7.10-1     |     Object     |     Machine     |     -     |
+|     20-002     |     Name entry is missing or has an empty string as its value   in an Optional Content Configuration Dictionary that is the value of the D   entry in the OCProperties entry in the Catalog dictionary.     |     UA1:7.10-1     |     Object     |     Machine     |     -     |
+|     20-003     |     The AS key appears in an Optional Content Configuration   Dictionary.     |     UA1:7.10-2     |     Object     |     Machine     |     -     |
+
 #### Checkpoint 21: Embedded Files
 #### Checkpoint 22: Article Threads
 #### Checkpoint 23: Digital Signatures
