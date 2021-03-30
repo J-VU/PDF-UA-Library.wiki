@@ -14,6 +14,8 @@
 
 [PDF/UA Technical Implementation Guide: Understanding ISO 32000-1 (PDF 1.7)](http://web.archive.org/web/20160330093658/http://www.aiim.org/Research-and-Publications/standards/committees/PDFUA/Technical-Implementation-Guide-32000-1) (from web archive)
 
+[ISO 32000-1 hosted by Adobe](https://www.adobe.com/content/dam/acom/en/devnet/pdf/pdfs/PDF32000_2008.pdf)
+
 ### Code
 
 [PDFTron on GitHub](https://github.com/PDFTron)
